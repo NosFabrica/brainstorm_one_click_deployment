@@ -1,3 +1,8 @@
+> **Note:** this repo has fallen behind production and will be brought back up to
+> date soon. One-click still works, but current builds need manual changes to
+> `docker-compose.yml` (new services, env vars and requirements, e.g. the
+> Scorecard Postgres database) before they run.
+
 to deploy, you need to first create 2 docker images.
 
 clone the brainstorm_server repo, and on the main directory, run:
